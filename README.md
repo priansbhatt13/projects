@@ -46,7 +46,7 @@ python "instauser.py"
 ```
 
 These are simple practice files, not a full application.
-Student Data Organizer (PR. 3 – Collection Manipulator)
+#Student Data Organizer (PR. 3 – Collection Manipulator)
 A menu-driven Python console program that manages student records using
 strings, collections, mutability/immutability, type casting and `del`.
 How to run
@@ -55,7 +55,7 @@ python3 student_data_organizer.py
 ```
 Requires Python 3.6+ (no external packages).
 Menu
-#	Option	What it does
+Option	What it does
 1	Add Student	Prompts for ID, name, age, grade, date of birth, subjects
 2	Display All Students	Prints every record in a formatted line
 3	Update Student Information	Edit name, age, grade or subjects of a student by ID
@@ -104,24 +104,4 @@ Storage – data lives in memory only and is lost when the program exits.
 Invalid input (letters instead of numbers, empty fields, bad dates) re-prompts
 instead of crashing; Ctrl+C / Ctrl+D exits cleanly.
 Sample session
-```
-Welcome to the Student Data Organizer!
-
-Select an option:
-1. Add Student
-...
-Enter your choice: 1
-
-Enter student details:
-Student ID: 101
-Name: Alice
-Age: 20
-Grade: B+
-Date of Birth (YYYY-MM-DD): 2002-05-14
-Subjects (comma-separated): Math, Science, English
-
-Student added successfully!
-
---- Display All Students ---
-Student ID: 101 | Name: Alice | Age: 20 | Grade: B+ | Subjects: Math, Science, English
 ```
