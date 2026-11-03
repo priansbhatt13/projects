@@ -46,3 +46,82 @@ python "instauser.py"
 ```
 
 These are simple practice files, not a full application.
+Student Data Organizer (PR. 3 – Collection Manipulator)
+A menu-driven Python console program that manages student records using
+strings, collections, mutability/immutability, type casting and `del`.
+How to run
+```bash
+python3 student_data_organizer.py
+```
+Requires Python 3.6+ (no external packages).
+Menu
+#	Option	What it does
+1	Add Student	Prompts for ID, name, age, grade, date of birth, subjects
+2	Display All Students	Prints every record in a formatted line
+3	Update Student Information	Edit name, age, grade or subjects of a student by ID
+4	Delete Student	Removes a record by ID using `del`
+5	Display Subjects Offered	Shows unique subjects across all students (via a set)
+6	Exit	Thank-you message and quit
+Where each requirement is met
+Requirement	Implementation
+f-strings	`display_all_students` (record lines)
+`.format()`	`delete_student`, subject total in `display_subjects_offered`
+`%` formatting	`update_student` confirmation, numbered subject list
+String manipulation	`strip()`, `title()`, `split(",")`, `", ".join(...)`
+List	`students` holds all records; subjects per student are a list; `append`, reassignment and `del students[index]` show mutability
+Tuple	`identity = (student_id, dob)` — option 3 → 5 tries to change it and shows the `TypeError`
+Set	`parse_subjects` removes duplicates; `display_subjects_offered` builds a set of all subjects
+Dictionary	Each record is `{student_id: {"name", "age", "grade", "subjects", "identity"}}`
+Type casting	`int()` on ID, age and menu choices (with error handling)
+`del` keyword	`del students[index]` in `delete_student`
+Data structure
+```python
+students = [
+    {101: {"name": "Alice", "age": 20, "grade": "B+",
+           "subjects": ["Math", "Science", "English"],
+           "identity": (101, "2002-05-14")}},
+    ...
+]
+```
+Assumptions
+Record shape – each entry in the main list is a one-item dictionary
+`{student_id: info}`, so student IDs are the dictionary keys as required.
+The ID/date-of-birth tuple is stored inside `info` under `"identity"`.
+Student ID is a positive whole number and must be unique; duplicates are rejected.
+Age is entered separately from the date of birth (as in the example)
+and must be a whole number from 1 to 120. It is mutable because it changes over time.
+Grade is free text (e.g., `B+`, `A`, `90`) and is stored as entered.
+Date of birth must be `YYYY-MM-DD`, a real date, and not in the future.
+Names and subjects are trimmed and title-cased (`alice` → `Alice`,
+`math` and `Math` count as the same subject). Subjects keep the order they were typed.
+Subject set – subjects are de-duplicated with a set when entered; "Display
+Subjects Offered" rebuilds the set from current records, so deleting a student
+also removes subjects that nobody else takes. Subjects are shown alphabetically.
+Immutable data – student ID and date of birth cannot be edited. Choosing
+that option demonstrates the tuple's immutability rather than changing the data.
+Updating subjects supports adding, removing, or replacing all subjects.
+Storage – data lives in memory only and is lost when the program exits.
+Invalid input (letters instead of numbers, empty fields, bad dates) re-prompts
+instead of crashing; Ctrl+C / Ctrl+D exits cleanly.
+Sample session
+```
+Welcome to the Student Data Organizer!
+
+Select an option:
+1. Add Student
+...
+Enter your choice: 1
+
+Enter student details:
+Student ID: 101
+Name: Alice
+Age: 20
+Grade: B+
+Date of Birth (YYYY-MM-DD): 2002-05-14
+Subjects (comma-separated): Math, Science, English
+
+Student added successfully!
+
+--- Display All Students ---
+Student ID: 101 | Name: Alice | Age: 20 | Grade: B+ | Subjects: Math, Science, English
+```
