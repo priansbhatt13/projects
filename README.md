@@ -105,3 +105,62 @@ Invalid input (letters instead of numbers, empty fields, bad dates) re-prompts
 instead of crashing; Ctrl+C / Ctrl+D exits cleanly.
 Sample session
 ```
+Personal Fitness Tracker Dashboard
+A basic Python project to record fitness activities, calculate simple fitness information, and show charts.
+Files
+`fitness_tracker.py` - Python program.
+`fitness_activities.csv` - sample fitness data.
+`README.md` - project details and sample output.
+Requirements
+Install Python and run this command to install the required libraries:
+```bash
+pip install pandas numpy matplotlib seaborn
+```
+Run the program
+Keep the Python file and CSV file in the same folder. Open the folder in a terminal and run:
+```bash
+python fitness_tracker.py
+```
+Use the menu to add an activity, calculate metrics, filter activities, generate a report, or show charts. Enter duration and calories as positive numbers. New activities are saved in the CSV file.
+Charts
+The program displays the four charts required for the project:
+Bar chart - time spent on each activity type.
+Line graph - calories burned over time.
+Pie chart - percentage distribution of activities.
+Heatmap - correlation between duration and calories burned.
+Sample output
+This is the report output using the sample `fitness_activities.csv` file:
+```text
+--- Fitness Report ---
+
+--- Fitness Metrics ---
+Total activities: 10
+Total calories burned: 2240
+Average duration: 37.0 minutes
+Average daily calories: 224.0
+
+Activity frequency:
+Activity Type
+Running    3
+Yoga       2
+Cycling    2
+Walking    2
+Gym        1
+Percentage change from first to last day: 33.33 %
+
+Total time spent on each activity:
+Activity Type
+Cycling    75
+Gym        50
+Running    95
+Walking    80
+Yoga       70
+
+Average calories per minute: 6.22
+```
+Python concepts used
+Control structures and list: loops, if conditions, input checking, and a list of activity examples.
+OOP: the `FitnessTracker` class has methods to log activities, calculate metrics, filter activities, and generate a report.
+NumPy: used for totals, averages, and percentage change.
+Pandas: used to read, save, group, and filter the CSV data.
+Matplotlib and Seaborn: used to display the bar chart, line graph, pie chart, and heatmap.
