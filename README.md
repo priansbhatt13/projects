@@ -104,8 +104,8 @@ Storage – data lives in memory only and is lost when the program exits.
 Invalid input (letters instead of numbers, empty fields, bad dates) re-prompts
 instead of crashing; Ctrl+C / Ctrl+D exits cleanly.
 Sample session
-```
-Personal Fitness Tracker Dashboard
+
+# Personal Fitness Tracker Dashboard
 A basic Python project to record fitness activities, calculate simple fitness information, and show charts.
 Files
 `fitness_tracker.py` - Python program.
@@ -117,7 +117,6 @@ Install Python and run this command to install the required libraries:
 pip install pandas numpy matplotlib seaborn
 ```
 Run the program
-Keep the Python file and CSV file in the same folder. Open the folder in a terminal and run:
 ```bash
 python fitness_tracker.py
 ```
