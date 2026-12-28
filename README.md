@@ -343,3 +343,98 @@ ASSUMPTIONS
 - Dot product and matrix multiplication need 2D arrays.
 - Standard deviation and variance are population versions.
 - Correlation compares the two arrays after flattening them.
+
+# Sales Data Analyzer
+
+Project Description
+
+Sales Data Analyzer is a Python-based project designed to analyze sales data using Python libraries such as Pandas, NumPy, Matplotlib, and Seaborn.
+
+The project provides a menu-driven interface that allows users to load, process, analyze, visualize, and export sales data.
+
+Features
+
+1. Data Loading
+   
+   - Load sales data from CSV files.
+   - Automatically generate a sample dataset if one does not exist.
+
+2. Data Analysis
+   
+   - Perform basic statistical analysis.
+   - Calculate mean, median, sum, and other statistical values.
+   - Explore sales trends and patterns.
+
+3. NumPy Operations
+   
+   - Perform numerical calculations.
+   - Combine and split arrays.
+   - Filter numerical data.
+
+4. Pandas Operations
+   
+   - Filter and manipulate datasets.
+   - Create pivot tables.
+   - Combine and split datasets.
+   - Export processed data.
+
+5. Data Visualization
+   
+   - Generate charts and graphs.
+   - Create heatmaps.
+   - Generate box plots.
+   - Display subplot dashboards.
+
+6. Data Export
+   
+   - Export analyzed data into supported file formats.
+
+Technologies Used
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Jupyter Notebook
+
+Installation
+
+Install the required Python libraries:
+
+pip install pandas numpy matplotlib seaborn
+
+How to Run
+
+1. Download or clone this repository.
+2. Open the project folder.
+3. Run the following command:
+
+python sales_data_analyzer.py
+
+4. Follow the menu instructions.
+5. At Option 1, enter:
+
+data/sales_data.csv
+
+The program will automatically create a sample dataset if the specified file does not exist.
+
+Project Structure
+
+Sales-Data-Analyzer/
+│
+├── sales_data_analyzer.py
+├── README.md
+│
+└── data/
+    └── sales_data.csv
+
+Jupyter Notebook
+
+The complete Python program can also be executed in Jupyter Notebook by copying the code into a notebook cell and running it.
+
+Notes
+
+- The project uses synthetic sample sales data.
+- Heatmap, Box Plot, and Subplot Dashboard visualizations are available under Option 6.
+- The program is menu-driven and designed for interactive use.
