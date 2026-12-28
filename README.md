@@ -286,4 +286,60 @@ This project demonstrates:
 - Python source code with a menu-driven interface.
 - Custom modules and packages.
 - Example outputs of toolkit operations.
+- 
+# NUMPY ANALYZER
 
+A menu-driven Python program for working with 1D, 2D and 3D NumPy arrays.
+
+HOW TO RUN
+pip install numpy
+python numpy_analyzer.py
+
+PROJECT FILES
+numpy_analyzer.py - source code
+requirements.txt - required library
+README.md - documentation
+
+MENU
+1. Create a NumPy Array (then index or slice it)
+2. Perform Mathematical Operations
+3. Combine or Split Arrays
+4. Search, Sort, or Filter Arrays
+5. Compute Aggregates and Statistics
+6. Exit
+
+FEATURES
+- Create, index and slice arrays
+- Add, subtract, multiply, divide
+- Dot product and matrix multiplication
+- Combine and split arrays
+- Search, sort and filter
+- Sum, mean, median, standard deviation, variance
+- Minimum, maximum, percentile, correlation
+
+EXAMPLE
+Array type: 2D, 2 rows, 3 columns
+Elements: 10 20 30 40 50 60
+Output:
+[[10 20 30]
+ [40 50 60]]
+
+OOP CONCEPTS
+Class: DataAnalytics
+Constructor: __init__
+Encapsulation: private __array
+Private method: __make_same_shape
+Class method: from_values
+Static method: read_numbers
+
+ERROR HANDLING
+Invalid input, such as letters instead of numbers, shows an error message instead of stopping the program.
+
+ASSUMPTIONS
+- Indexes start at 0, and the end of a slice is not included.
+- An array must be created before using other options.
+- Combining and splitting work along the first axis.
+- Sorting works along the last axis (each row separately).
+- Dot product and matrix multiplication need 2D arrays.
+- Standard deviation and variance are population versions.
+- Correlation compares the two arrays after flattening them.
