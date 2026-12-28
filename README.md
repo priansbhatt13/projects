@@ -438,3 +438,143 @@ Notes
 - The project uses synthetic sample sales data.
 - Heatmap, Box Plot, and Subplot Dashboard visualizations are available under Option 6.
 - The program is menu-driven and designed for interactive use.
+
+# Stock Market Analysis
+
+Project Description
+
+Stock Market Analysis is a Python-based project designed to analyze historical stock market data and identify trends and patterns in stock prices over time.
+
+The project uses historical stock data from Yahoo Finance to calculate technical indicators, analyze trading volume, and visualize stock market performance.
+
+Features
+
+1. Historical Stock Data
+   
+   - Download historical stock data using Yahoo Finance.
+   - Load stock data from CSV files.
+   - Support different stock tickers, periods, and intervals.
+
+2. Statistical Analysis
+   
+   - Calculate mean, median, maximum, and minimum stock prices.
+   - Display descriptive statistics.
+   - Calculate overall stock returns.
+
+3. Technical Indicators
+   
+   - Calculate 20-day Simple Moving Average (SMA).
+   - Calculate 50-day Simple Moving Average (SMA).
+   - Calculate daily percentage returns.
+   - Calculate rolling volatility.
+   - Calculate cumulative returns.
+
+4. Data Visualization
+   
+   - Stock closing price charts.
+   - Moving average comparison charts.
+   - Trading volume charts.
+   - Daily returns charts.
+   - Stock analysis dashboard.
+   - Correlation heatmap.
+
+5. Trend Analysis
+   
+   - Compare 20-day and 50-day moving averages.
+   - Analyze recent stock price momentum.
+   - Identify historical price patterns.
+
+6. Data Export
+   
+   - Export analyzed stock data and technical indicators to CSV.
+
+Technologies Used
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- yfinance
+- Yahoo Finance
+
+Installation
+
+Install the required Python libraries:
+
+pip install yfinance pandas numpy matplotlib seaborn
+
+How to Run
+
+Run the following command in your terminal:
+
+python stock_market_analysis.py
+
+How to Use
+
+1. Run the Python program.
+2. Select Option 1 to download historical stock data from Yahoo Finance.
+3. Enter a stock ticker.
+
+Examples:
+
+AAPL
+MSFT
+GOOGL
+RELIANCE.NS
+TCS.NS
+
+4. Select the required historical period and interval.
+5. Use the menu options to analyze stock prices, calculate indicators, and generate visualizations.
+6. Export the results using Option 11.
+
+Alternatively, select Option 2 to load an existing CSV dataset.
+
+Project Structure
+
+Stock-Market-Analysis/
+│
+├── stock_market_analysis.py
+├── README.md
+│
+├── data/
+│   └── stock_data.csv
+│
+└── output/
+    ├── price_moving_averages.png
+    ├── trading_volume.png
+    ├── daily_returns.png
+    ├── stock_dashboard.png
+    ├── correlation_heatmap.png
+    └── stock_analysis_results.csv
+
+Note: The data and output files are generated when the program is used.
+
+Assumptions
+
+- Historical stock prices are obtained from Yahoo Finance.
+- An active internet connection is required to download stock data.
+- Users can alternatively provide their own historical stock CSV dataset.
+- The closing price is used for calculating moving averages and returns.
+- The 20-day and 50-day moving averages are used as technical indicators.
+- Missing volume data is handled without stopping the analysis.
+- Historical market data does not guarantee future stock performance.
+
+Limitations
+
+- Data availability depends on Yahoo Finance.
+- Some stock tickers may not be supported.
+- Technical indicators are based on historical data.
+- The project does not provide guaranteed buy or sell recommendations.
+
+Purpose
+
+This project is developed for educational purposes to demonstrate Python programming, data analysis, numerical calculations, and data visualization using historical stock market data.
+
+Author
+
+Created as a Python Stock Market Data Analysis Project.
+
+Disclaimer
+
+This project is intended for educational and analytical purposes only. It is not financial or investment advice.
