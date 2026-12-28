@@ -163,3 +163,127 @@ OOP: the `FitnessTracker` class has methods to log activities, calculate metrics
 NumPy: used for totals, averages, and percentage change.
 Pandas: used to read, save, group, and filter the CSV data.
 Matplotlib and Seaborn: used to display the bar chart, line graph, pie chart, and heatmap.
+# Multi-Utility Toolkit 🐍
+
+📌 Project Overview
+
+The Multi-Utility Toolkit is a menu-driven Python application that integrates multiple standard Python modules and custom packages into one program.
+
+It demonstrates Python modular programming, package creation, code reusability, and practical applications of built-in modules.
+
+🚀 Features
+
+1. Date and Time Operations
+
+- Display current date and time.
+- Calculate the difference between two dates.
+- Format dates using "strftime()".
+- Stopwatch functionality.
+- Countdown timer.
+
+2. Mathematical Operations
+
+- Calculate factorials.
+- Calculate compound interest.
+- Perform trigonometric calculations.
+- Calculate areas of geometric shapes.
+
+3. Random Data Generation
+
+- Generate random numbers.
+- Generate random lists.
+- Create random passwords.
+- Generate random OTPs.
+
+4. Unique Identifier Generation
+
+- Generate unique identifiers using UUID4.
+- Create unique IDs for files, records, and sessions.
+
+5. Custom File Operations
+
+- Create new files.
+- Write data into files.
+- Read file contents.
+- Append data to existing files.
+
+6. Dynamic Module Exploration
+
+- Explore module attributes using Python's "dir()" function.
+- Inspect built-in and custom modules dynamically.
+
+🛠️ Technologies Used
+
+- Python 3
+- datetime
+- time
+- math
+- random
+- uuid
+- secrets
+- string
+- pathlib
+
+📂 Project Structure
+
+Modular-Utility-Toolkit/
+│
+├── main.py
+│
+├── utility_toolkit/
+│   ├── __init__.py
+│   ├── datetime_tools.py
+│   ├── math_tools.py
+│   ├── random_tools.py
+│   ├── uuid_tools.py
+│   └── file_tools.py
+│
+└── README.md
+
+⚙️ Installation and Execution
+
+Step 1: Clone the Repository
+
+git clone https://github.com/YOUR-USERNAME/Modular-Utility-Toolkit.git
+
+Step 2: Navigate to the Project Directory
+
+cd Modular-Utility-Toolkit
+
+Step 3: Run the Application
+
+python main.py
+
+No external Python packages are required.
+
+💻 Main Menu
+
+The application provides the following menu options:
+
+1. Datetime and Time Operations
+2. Mathematical Operations
+3. Random Data Generation
+4. Generate Unique Identifiers (UUID)
+5. File Operations (Custom Module)
+6. Explore Module Attributes (dir())
+7. Exit
+
+🎯 Learning Objectives
+
+This project demonstrates:
+
+- Python modular programming.
+- Creating custom modules and packages.
+- Using built-in Python libraries.
+- Implementing reusable functions.
+- Understanding "__init__.py".
+- Using "__name__" and "__main__".
+- Performing file handling operations.
+- Building menu-driven console applications.
+
+📦 Project Deliverables
+
+- Python source code with a menu-driven interface.
+- Custom modules and packages.
+- Example outputs of toolkit operations.
+
