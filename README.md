@@ -163,7 +163,7 @@ OOP: the `FitnessTracker` class has methods to log activities, calculate metrics
 NumPy: used for totals, averages, and percentage change.
 Pandas: used to read, save, group, and filter the CSV data.
 Matplotlib and Seaborn: used to display the bar chart, line graph, pie chart, and heatmap.
-# Multi-Utility Toolkit 🐍
+# Modular-Utility Toolkit 🐍
 
 📌 Project Overview
 
